@@ -165,7 +165,6 @@ The current architecture establishes the following technical limits:
 * Implement a chunk-based memory buffer (`std::vector<char>`) to optimize disk I/O system calls for 1GB+ files.
 * Serialize the tree structure directly rather than the frequency table to reduce header footprint.
 * Add progress indicators for large file processing.
-* Explore Canonical Huffman Coding for further optimization.
 
 ---
 
