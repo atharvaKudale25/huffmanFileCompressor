@@ -155,9 +155,8 @@ Let **N** = size of the input file in bytes, and **K** = number of distinct char
 ## ⚠️ System Limits
 
 The current architecture establishes the following technical limits:
-* **Max Character Frequency:** `2,147,483,647` occurrences per distinct byte (constrained by `int32_t`).
-* **Max File Size:** `~8 EiB` (Exabytes), constrained by `int64_t` original file size tracking. (Practical limits are dictated by your OS and disk I/O speeds).
-
+* **Max Character Frequency:** `4,294,967,295` occurrences per distinct byte (constrained by `uint32_t`).
+* **Max File Size:** `~16 EiB` (Exabytes), constrained by `uint64_t` tracking the original file size. (Practical limits are dictated by your OS and disk I/O speeds).
 ---
 
 ## 🔮 Future Improvements
